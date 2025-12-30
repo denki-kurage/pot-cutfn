@@ -1,0 +1,15 @@
+{
+  "name": "pot-cutfn",
+  "version": "1.0.1",
+  "description": "Remove the file name from the POT file.",
+  "license": "MIT",
+  "bin": {
+	  "pot-cutfni": "index.js"
+  },
+  "author": "denkikurage",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
